@@ -19,3 +19,23 @@ This directory contains structured notes from my AWS Cloud Computing learning jo
 - Revise concepts for technical interviews.
 
 **Status:** Learning in progress.
+
+## AWS Educate Access Verification
+
+**Platform:** AWS Educate
+
+**Access Status:** Successfully signed in.
+
+### Verified
+- Accessed the AWS Educate student dashboard.
+- Opened the Courses & Labs section.
+- Viewed available self-paced cloud courses.
+- Identified cloud learning resources.
+
+### Pending Verification
+- Access to individual hands-on lab environments.
+- Availability and conditions of specific AWS service labs.
+
+**Key Learning:** AWS Educate provides a learning environment to explore AWS cloud concepts without immediately creating a paid AWS account.
+
+**Status:** Initial access verified.
